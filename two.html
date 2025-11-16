@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>hello </h1>
+    <button id="start">start</button>
+    <button id="stop">stop</button>
+
+</body>
+<script>
+    // setInterval(function(){
+    //     ("hello",Date.now())
+    // },2000)
+    // const sayDate=function(str){
+    //     document.querySelector('#start').
+    //     addEventListener('click',function(){
+    //         console.log(str,Date.now());
+
+    //     })
+
+    // }
+    // const intervalid=setInterval(sayDate,1000,"hi")
+
+    // const stope=function(){
+    //     document.querySelector('#stop').
+    //     addEventListener('click',function(){
+    //         console.log(sayDate,1000,str)
+    //     })
+    //}
+    let intervalId;
+    const saydate=function(str){
+        console.log(str,Date.now());
+    }
+    document.querySelector('#start').
+    addEventListener('click',function(){
+        intervalId=setInterval(saydate,1000,"hi")
+    })
+    document.querySelector('#stop').
+    addEventListener('click',function(){
+        clearInterval(intervalId)
+        console.log("stop")
+    
+    })
+
+        // clearInterval(intervalId)
+
+</script>
+</html>
